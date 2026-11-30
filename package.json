@@ -5,16 +5,16 @@
 	"author": "norm0",
 	"license": "MIT",
 	"devDependencies": {
-		"vite": "^8.3.1"
+		"vite": "^8.3.8"
 	},
 	"scripts": {
 		"start": "vite build --watch --outDir dist --emptyOutDir --mode development",
 		"build": "vite build --outDir dist --emptyOutDir"
 	},
 	"dependencies": {
-		"@netlify/identity": "^2.0.0",
+		"@netlify/identity": "^2.0.1",
 		"@popperjs/core": "^2.11.8",
-		"bootstrap": "^5.3.8",
+		"bootstrap": "^5.3.9",
 		"photoswipe": "^5.4.4"
 	}
 }

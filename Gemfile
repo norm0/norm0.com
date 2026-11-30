@@ -14,7 +14,7 @@ gem 'middleman-inline_svg'
 # Development
 gem 'pry', '~> 0.16.1'
 gem 'rake'
-gem 'rubocop', '~> 1.91'
+gem 'rubocop', '~> 1.93'
 gem 'webrick'
 
 # Security updates - compatible with current Ruby
