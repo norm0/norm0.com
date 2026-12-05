@@ -1,12 +1,12 @@
 name:         "norm0.com"
 description:  "Personal website and portfolio of Norm Orstad, showcasing professional work and projects"
-host:         "https://bitbucket.org/norm0/norm0.com"
+host:         "https://www.norm0.com"
 keywords:     "product designer, ux designer, ui designer, startup designer"
 thumbnail:    "banner.jpg"
 favicon:      "_favicon.svg"
 base_color:   "#fafafa"
-repository:   "https://bitbucket.org/norm0/norm0.com"
-license:      "https://bitbucket.org/norm0/norm0.com/license"
+repository:   "https://github.com/norm0/norm0.com"
+license:      "https://github.com/norm0/norm0.com/blob/main/LICENSE"
 
 # Meta tags configuration
 meta_tags:
@@ -25,7 +25,7 @@ author:
   name:       "Norm Orstad"
   email:      "norm@orstad.com"
   phone:      "+1-612-567-3662"
-  website:    "https://norm0.com"
+  website:    "https://www.norm0.com"
   # Available social media tags: bitbucket dribbble facebook github gitlab instagram linkedin medium twitter
   github:     "norm0"
   dribbble:   "norm0"

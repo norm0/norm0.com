@@ -13,7 +13,8 @@ type Project = {
 
 function projectFromPath(pathname: string): Project | undefined {
   const parts = pathname.split("/").filter(Boolean);
-  if (parts.length !== 2 || parts[0] !== "projects") return undefined;
+  // Covers /projects/<slug> and everything beneath it (index.html, .gz, assets).
+  if (parts.length < 2 || parts[0] !== "projects") return undefined;
 
   const slug = parts[1];
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) return undefined;

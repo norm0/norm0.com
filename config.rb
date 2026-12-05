@@ -64,7 +64,6 @@ activate :external_pipeline,
          source: 'dist',
          latency: 1
 
-activate :dotenv
 activate :meta_tags
 activate :directory_indexes
 
@@ -74,6 +73,9 @@ activate :directory_indexes
 page '/*.xml',  layout: false
 page '/*.json', layout: false
 page '/*.txt',  layout: false
+
+# Netlify serves a custom error page only from /404.html at the site root.
+page '/404.html', directory_index: false
 
 # With alternative layout
 # page '/path/to/file.html', layout: 'other_layout'
@@ -109,8 +111,6 @@ end
 
 configure :build do
   ignore   File.join(config[:js_dir], '*') # handled by Vite pipeline
-  set      :asset_host, @app.data.site.host
-  set      :relative_links, true
 
   # Optimize assets
   # Skip Vite outputs (already hashed) so dynamic imports keep working
@@ -121,11 +121,9 @@ configure :build do
     %r{^assets/},
     /^bundle\.js$/
   ]
-  activate :gzip
   activate :minify_css
   activate :minify_html, remove_comments: true
   # activate :minify_javascript
-  activate :relative_assets
 
   # Ignore unnecessary files during build
   ignore 'assets/stylesheets/components/.gitkeep'

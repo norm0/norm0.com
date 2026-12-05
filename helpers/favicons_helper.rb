@@ -39,7 +39,7 @@ module FaviconsHelper
 
     favicon.each_key do |key|
       case key
-      when :icon then attributes[:href]  = favicon[key]
+      when :icon then attributes[:href]  = "/#{favicon[key]}"
       when :size then attributes[:sizes] = favicon[key]
       else attributes[key] = favicon[key]
       end
