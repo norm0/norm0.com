@@ -14,4 +14,4 @@
 
 [[edge_functions]]
   function = "protect-project"
-  path = "/projects/augeo/"
+  path = "/projects/augeo/*"

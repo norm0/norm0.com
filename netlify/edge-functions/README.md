@@ -6,8 +6,9 @@ configured `/projects/<slug>` routes. Projects that are not listed in
 
 ## Add protection to another project
 
-For a page such as `/projects/client-work`, add both forms of its route to
-`netlify.toml`:
+For a page such as `/projects/client-work`, add the route and everything under
+it to `netlify.toml`. The `/*` entry matters: without it the built file
+`/projects/client-work/index.html` would be served without a password.
 
 ```toml
 [[edge_functions]]
@@ -16,7 +17,7 @@ For a page such as `/projects/client-work`, add both forms of its route to
 
 [[edge_functions]]
   function = "protect-project"
-  path = "/projects/client-work/"
+  path = "/projects/client-work/*"
 ```
 
 The slug determines the secret names. Hyphens become underscores and letters

@@ -1,5 +1,5 @@
 {
-	"name": "middleman-webpack",
+	"name": "norm0.com",
 	"version": "1.0.0-alpha",
 	"description": "Middleman + Vite pipeline (Bootstrap/PhotoSwipe)",
 	"author": "norm0",
@@ -12,8 +12,6 @@
 		"build": "vite build --outDir dist --emptyOutDir"
 	},
 	"dependencies": {
-		"@netlify/identity": "^2.0.1",
-		"@popperjs/core": "^2.11.8",
 		"bootstrap": "^5.3.9",
 		"photoswipe": "^5.4.4"
 	}

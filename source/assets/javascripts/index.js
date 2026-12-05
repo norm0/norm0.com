@@ -1,5 +1,3 @@
-import 'bootstrap';
-
 import PhotoSwipeLightbox from 'photoswipe/lightbox';
 import PhotoSwipe from 'photoswipe';
 

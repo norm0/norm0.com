@@ -12,3 +12,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # parallel 2.x requires a newer Ruby than the 3.2.4 Netlify builds with.
+      # Remove this once RUBY_VERSION in netlify.toml is upgraded.
+      - dependency-name: "parallel"
+        update-types: ["version-update:semver-major"]
