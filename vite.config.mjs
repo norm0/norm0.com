@@ -6,7 +6,7 @@ export default {
     emptyOutDir: true,
     sourcemap: true,
     rollupOptions: {
-      input: resolve(__dirname, 'source/assets/javascripts/index.js'),
+      input: resolve(import.meta.dirname, 'source/assets/javascripts/index.js'),
       output: {
         entryFileNames: 'bundle.js',
         assetFileNames: '[name][extname]'
@@ -15,7 +15,7 @@ export default {
   },
   resolve: {
     alias: {
-      '@': resolve(__dirname, 'source/assets')
+      '@': resolve(import.meta.dirname, 'source/assets')
     }
   }
 };
