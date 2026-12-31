@@ -16,4 +16,4 @@ gem 'rubocop', '~> 1.93'
 gem 'webrick'
 
 # Security updates - compatible with current Ruby
-gem 'nokogiri', '~> 1.19'
+gem 'nokogiri', '~> 1.20'
